@@ -1,0 +1,42 @@
+/* タブレット向け */
+@media all and (max-width: 1024px) {
+    .main {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .learning-history, .studying, .next-steps, .future-goals {
+        width: 50%;
+    }
+}
+/* スマホ向け */
+@media all and (max-width: 768px) {
+    .this-month-goal ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .this-month-goal li {
+        padding: 10px;
+    }
+
+    .main {
+        display: flex;
+        flex-wrap: wrap;
+
+    }
+    .learning-history, .studying, .next-steps, .future-goals {
+        text-align: center;
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    .contact-icon {
+        flex-direction: column;
+    }
+
+    .contact-icon a {
+        margin: 10px 0;
+        border: 2px solid rgb(21, 37, 221);
+    }
+}

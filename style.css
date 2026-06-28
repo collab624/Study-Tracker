@@ -1,0 +1,79 @@
+*{
+    box-sizing: border-box;
+}
+
+header {
+    padding: 1px;
+    background-color: rgba(129, 167, 224, 0.2);
+    
+    
+}
+
+.header-wrapper {
+    text-align: center;
+    background-image: url(https://www.u-can.co.jp/course/data/in_html/1459/column/__icsFiles/afieldfile/2023/03/28/1459_7.jpg);
+
+}
+
+.header-wrapper h1 {
+    letter-spacing: 10px;
+}
+
+.header-wrapper span {
+    color: red;
+    font-weight: bold;
+}
+
+body {
+    margin: 0;
+}
+.this-month-goal ul {
+    display: flex;
+    list-style: none;
+    
+}
+
+.this-month-goal li {
+    flex: auto;
+    padding: 10px;
+    margin: 10px;
+    border: 3px solid black;
+    border-radius: 5px;
+    background-color: #98c0cb61;
+}
+
+.learning-history span {
+    font-weight: bold;
+}
+
+.main {
+    display: flex;
+    
+    
+}
+
+.learning-history, .studying, .next-steps, .future-goals {
+    border: 3px solid black;
+    padding: 2px;
+    width: 24%;
+    
+
+}
+
+.contact h3 {
+    text-align: center;
+}
+
+.contact-icon {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.btn {
+    padding: 5px 5px;
+    border-radius: 20px;
+    background-color: yellow;
+    text-align: center;
+    text-decoration: none;
+    
+}
